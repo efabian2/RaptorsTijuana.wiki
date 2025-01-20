@@ -1,4 +1,4 @@
-**### ## # Welcome to the RaptorsTijuana wiki!**
+# **### ## # Welcome to the RaptorsTijuana wiki!**
 
 Historia Raptors
 
