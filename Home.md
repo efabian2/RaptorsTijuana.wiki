@@ -2,7 +2,7 @@
 
 Historia Raptors
 
-Menu Principal
+## Menu Principal
 
 ## 1. Ejercicios En Casa
 
